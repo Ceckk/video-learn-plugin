@@ -14,7 +14,7 @@
       "category": "productivity",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/REPLACE_WITH_YOUR_USERNAME/video-learn-plugin.git",
+        "url": "https://github.com/Ceckk/video-learn-plugin.git",
         "path": ".",
         "ref": "main"
       }

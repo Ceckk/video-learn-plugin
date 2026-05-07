@@ -14,7 +14,7 @@ Notes are saved to `./video-notes/<slug>.md` in whatever directory Claude Code i
 In Claude Code:
 
 ```
-/plugin marketplace add https://github.com/REPLACE_WITH_YOUR_USERNAME/video-learn-plugin
+/plugin marketplace add https://github.com/Ceckk/video-learn-plugin
 /plugin install video-learn
 ```
 
