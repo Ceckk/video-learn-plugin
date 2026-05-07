@@ -1,0 +1,8 @@
+{
+  "name": "video-learn",
+  "description": "Extract transcripts and structured notes from any video platform — YouTube, Instagram, TikTok, Twitter/X, Vimeo, and 1000+ sites via yt-dlp + Whisper",
+  "author": {
+    "name": "Andrea Cecovig",
+    "email": "andrea.cecovig@gmail.com"
+  }
+}

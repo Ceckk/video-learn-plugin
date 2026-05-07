@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "video-learn-marketplace",
+  "description": "Single-plugin marketplace for video-learn",
+  "owner": {
+    "name": "Andrea Cecovig",
+    "email": "andrea.cecovig@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "video-learn",
+      "description": "Extract transcripts and structured notes from any video platform via yt-dlp + Whisper",
+      "author": { "name": "Andrea Cecovig" },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/REPLACE_WITH_YOUR_USERNAME/video-learn-plugin.git",
+        "path": ".",
+        "ref": "main"
+      }
+    }
+  ]
+}
